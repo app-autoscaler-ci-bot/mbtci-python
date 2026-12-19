@@ -1,5 +1,5 @@
 # Use the base image
-FROM devxci/mbtci-java21-node22@sha256:f82f29a4f18f1ffd55d5c9571ecc91e0a0d1f2d172c8f2ff691c3434a0e29e0c
+FROM devxci/mbtci-java21-node22@sha256:2ed2dc0d4c7d56bdb88a24be31a00963f57f89e519d2317b20313a2a1873a4b2
 
 LABEL org.opencontainers.image.source=https://github.com/autoscaler-ci-bot/mbtci-python
 LABEL org.opencontainers.image.description="devxci/mbtci-java21-node22-based container image with Python 3 and pipx installed"
